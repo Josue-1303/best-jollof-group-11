@@ -43,7 +43,7 @@ $isLoggedIn = isset($_SESSION["user_id"]);
                 Modern Multicultural<br>
                 Fusion
             </h1>
-            <a href="HTML%20AND%20OTHER%20PAGES/reservations/reserve.php" class="cta-button">RESERVE TABLE</a>
+            <a href="reservations.php" class="cta-button">RESERVE TABLE</a>
         </div>
     </section>
 
