@@ -82,8 +82,9 @@ Timeline
 Week 1: Database design and setup
 Week 2: Core feature implementation
 Week 3: Front-end development
-Week 4: Testing and deployment## Progress
+Week 4: Testing and deployment
 
 ## Progress
 
-- Updated the Home, Menu, and Contact links in [PR #1](https://github.com/Josue-1303/best-jollof-group-11/pull/1). Testing in XAMPP is still pending.
+- Updated the homepage links for Home, Menu, Contact Us, and About Us. Home and Contact Us opened in the local browser. About Us points to Our Story, and the link and target were verified on the local server.
+- The Menu link reaches the correct PHP page. Testing the dishes, prices, and photos still requires a running local MySQL server and the test database.
