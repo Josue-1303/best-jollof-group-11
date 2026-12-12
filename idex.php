@@ -20,10 +20,10 @@ $isLoggedIn = isset($_SESSION["user_id"]);
                 <span></span>
                 <span></span>
             </div>
-            <a href="index.php" class="logo">PULORACA FUSION</a>
+            <a href="idex.php" class="logo">PULORACA FUSION</a>
             <div class="nav-links">
-                <a href="index.php">Home</a>
-                <a href="puloraca1.github.io/HTML AND OTHER PAGES/Menu/menu.php">Menu</a>
+                <a href="idex.php">Home</a>
+                <a href="HTML%20AND%20OTHER%20PAGES/Menu/menu.php">Menu</a>
                 <a href="puloraca1.github.io/HTML AND OTHER PAGES/ABOUTUS.png">About Us</a>
                 <?php if ($isLoggedIn): ?>
                     <span>Welcome, <?php echo htmlspecialchars($_SESSION["username"]); ?></span>
@@ -132,7 +132,7 @@ $isLoggedIn = isset($_SESSION["user_id"]);
             </div>
             <div class="footer-links">
                 <a href="puloraca1.github.io/HTML AND OTHER PAGES/privacy.html">Privacy Policy</a>
-                <a href="puloraca1.github.io/HTML AND OTHER PAGES/contact form/contact.html">Contact Us</a>
+                <a href="HTML%20AND%20OTHER%20PAGES/contact%20form/contact.html">Contact Us</a>
                 <a href="puloraca1.github.io/HTML AND OTHER PAGES/feedback/feedback_form.html">Feedback</a>
                 <a href="puloraca1.github.io/HTML AND OTHER PAGES/login/login.html">Login</a>
             </div>
