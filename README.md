@@ -88,3 +88,4 @@ Week 4: Testing and deployment
 
 - Updated the homepage links for Home, Menu, Contact Us, and About Us. Home and Contact Us opened in the local browser. About Us points to Our Story, and the link and target were verified on the local server.
 - The Menu link reaches the correct PHP page. Testing the dishes, prices, and photos still requires a running local MySQL server and the test database.
+- Fixed the Privacy Policy and Feedback footer links. Both pages loaded on the local server. Feedback submission was not tested.
