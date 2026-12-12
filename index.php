@@ -20,9 +20,9 @@ $isLoggedIn = isset($_SESSION["user_id"]);
                 <span></span>
                 <span></span>
             </div>
-            <a href="idex.php" class="logo">PULORACA FUSION</a>
+            <a href="index.php" class="logo">PULORACA FUSION</a>
             <div class="nav-links">
-                <a href="idex.php">Home</a>
+                <a href="index.php">Home</a>
                 <a href="HTML%20AND%20OTHER%20PAGES/PuloracaMenu.png">Menu</a>
                 <a href="#about">About Us</a>
                 <?php if ($isLoggedIn): ?>
