@@ -131,9 +131,9 @@ $isLoggedIn = isset($_SESSION["user_id"]);
                 </address>
             </div>
             <div class="footer-links">
-                <a href="puloraca1.github.io/HTML AND OTHER PAGES/privacy.html">Privacy Policy</a>
+                <a href="HTML%20AND%20OTHER%20PAGES/privacy.html">Privacy Policy</a>
                 <a href="HTML%20AND%20OTHER%20PAGES/contact%20form/contact.html">Contact Us</a>
-                <a href="puloraca1.github.io/HTML AND OTHER PAGES/feedback/feedback_form.html">Feedback</a>
+                <a href="HTML%20AND%20OTHER%20PAGES/feedback/feedback_form.html">Feedback</a>
                 <a href="puloraca1.github.io/HTML AND OTHER PAGES/login/login.html">Login</a>
             </div>
         </div>
