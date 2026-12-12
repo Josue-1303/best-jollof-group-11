@@ -87,5 +87,12 @@ Week 4: Testing and deployment
 ## Progress
 
 - Updated the homepage links for Home, Menu, Contact Us, and About Us. Home and Contact Us opened in the local browser. About Us points to Our Story, and the link and target were verified on the local server.
-- The Menu link reaches the correct PHP page. Testing the dishes, prices, and photos still requires a running local MySQL server and the test database.
+- Tested the Menu page locally with MariaDB: all five sample dishes, their photos, and their prices in euros loaded. Reimporting the seed kept the total at five rows.
 - Fixed the Privacy Policy and Feedback footer links. Both pages loaded on the local server. Feedback submission was not tested.
+
+## Run the sample menu locally
+
+1. Start Apache and MySQL in XAMPP, then open phpMyAdmin from the MySQL Admin button.
+2. Import `menu.sql` from the repository root. It creates `puloraca_fusion` and adds five sample dishes without changing the user or feedback tables.
+3. Set up a local database account with read access to `puloraca_fusion.menu` and point your local copy of `HTML AND OTHER PAGES/Menu/db_config.php` to it. Do not commit local credentials or configuration changes.
+4. Open the homepage through your local PHP server, click **Menu**, and check the dishes, photos, and euro prices.
