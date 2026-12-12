@@ -23,7 +23,7 @@ $isLoggedIn = isset($_SESSION["user_id"]);
             <a href="idex.php" class="logo">PULORACA FUSION</a>
             <div class="nav-links">
                 <a href="idex.php">Home</a>
-                <a href="HTML%20AND%20OTHER%20PAGES/Menu/menu.php">Menu</a>
+                <a href="HTML%20AND%20OTHER%20PAGES/PuloracaMenu.png">Menu</a>
                 <a href="#about">About Us</a>
                 <?php if ($isLoggedIn): ?>
                     <span>Welcome, <?php echo htmlspecialchars($_SESSION["username"]); ?></span>
