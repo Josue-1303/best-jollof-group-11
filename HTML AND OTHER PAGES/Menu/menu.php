@@ -26,7 +26,7 @@ $result = $connection->query($sql);
                     <img src="images/<?php echo htmlspecialchars($row['image']); ?>" alt="<?php echo htmlspecialchars($row['name']); ?>">
                     <h2><?php echo htmlspecialchars($row['name']); ?></h2>
                     <p><?php echo htmlspecialchars($row['description']); ?></p>
-                    <span class="price">$<?php echo number_format($row['price'], 2); ?></span>
+                    <span class="price">€<?php echo number_format($row['price'], 2); ?></span>
                 </div>
             <?php endwhile; ?>
         <?php else: ?>
