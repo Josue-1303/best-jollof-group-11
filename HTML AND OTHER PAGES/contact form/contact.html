@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact page</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <style>
+        .alert {
+            margin-bottom: 20px;
+            display: none;
+        }
+        .map-container iframe {
+            width: 100%;
+            border: 0;
+        }
+        .contact-list {
+            margin-top: 20px;
+            padding-left: 0;
+        }
+        .list-item {
+            margin-bottom: 15px;
+            list-style: none;
+        }
+        .list-item i {
+            margin-right: 10px;
+            width: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-6">
+                <h1>Contact us</h1>
+                <p>Contact us @ +358 406856457 or provide your details below. We will contact you within an hour 
+                after submission of your contact details.</p>
+                
+                <!-- Message Alerts -->
+                <div id="successAlert" class="alert alert-success" role="alert" style="display: none;">
+                    Thank you for your message. We will contact you soon!
+                </div>
+                <div id="errorAlert" class="alert alert-danger" role="alert" style="display: none;">
+                </div>
+
+                <form action="contact.php" method="POST" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" class="form-control" id="name" name="name" required>
+                        
+                        <label for="email" class="mt-3">Email:</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+
+                        <label for="number" class="mt-3">Contact number:</label>
+                        <input type="tel" class="form-control" id="number" name="number" required>
+
+                        <label for="message" class="mt-3">Message:</label>
+                        <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+
+                        <div class="custom-control custom-checkbox mt-3">
+                            <input type="checkbox" class="custom-control-input" id="customCheck" name="terms" required>
+                            <label class="custom-control-label" for="customCheck">I agree privacy terms and conditions.</label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary mt-3" name="submit">Submit</button>
+                </form>
+            </div>
+
+            <div class="col-sm-6">
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1935.75049094512!2d24.473062099999996!3d60.976219300000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x468e5d813d4eebf7%3A0xdda24488a07dbd60!2sK-Market%20Visam%C3%A4ki!5e0!3m2!1sen!2sfi!4v1739701647868!5m2!1sen!2sfi" 
+                        height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+
+                    <div class="rt">
+                        <ul class="contact-list">
+                            <li class="list-item">
+                                <i class="fa fa-map-marker"></i>
+                                <span class="contact-text place">
+                                    123 Puloraca Fusion Street, Hämeenlinna, Finland
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <i class="fa fa-envelope"></i>
+                                <span class="contact-text">
+                                    <a href="mailto:puloraca_fusion@gmail.com">puloraca_fusion@gmail.com</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <i class="fa fa-phone"></i>
+                                <span class="contact-text">
+                                    (+358) 04-457-6152
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Function to get URL parameters
+        function getUrlParameters() {
+            const params = new URLSearchParams(window.location.search);
+            const status = params.get('status');
+            const message = params.get('message');
+            
+            if (status === 'success') {
+                document.getElementById('successAlert').style.display = 'block';
+                document.getElementById('contactForm').reset(); // Reset form on success
+            } else if (status === 'error') {
+                const errorAlert = document.getElementById('errorAlert');
+                errorAlert.textContent = message || 'An error occurred. Please try again.';
+                errorAlert.style.display = 'block';
+            }
+        }
+
+        // Run when page loads
+        window.onload = getUrlParameters;
+    </script>
+</body>
+</html>
