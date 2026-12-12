@@ -20,11 +20,11 @@ $isLoggedIn = isset($_SESSION["user_id"]);
                 <span></span>
                 <span></span>
             </div>
-            <a href="index.php" class="logo">PULORACA FUSION</a>
+            <a href="idex.php" class="logo">PULORACA FUSION</a>
             <div class="nav-links">
-                <a href="index.php">Home</a>
-                <a href="puloraca1.github.io/HTML AND OTHER PAGES/Menu/menu.php">Menu</a>
-                <a href="puloraca1.github.io/HTML AND OTHER PAGES/ABOUTUS.png">About Us</a>
+                <a href="idex.php">Home</a>
+                <a href="HTML%20AND%20OTHER%20PAGES/Menu/menu.php">Menu</a>
+                <a href="#about">About Us</a>
                 <?php if ($isLoggedIn): ?>
                     <span>Welcome, <?php echo htmlspecialchars($_SESSION["username"]); ?></span>
                     <a href="HTML AND OTHER PAGES/login/logout.php" class="logout-button">Logout</a>
@@ -112,7 +112,7 @@ $isLoggedIn = isset($_SESSION["user_id"]);
                 <img src="HTML AND OTHER PAGES\Interior.jpg" alt="Restaurant Interior">
             </div>
             <div class="about-content">
-                <h2>Our Story</h2>
+                <h2 id="about">Our Story</h2>
                 <p>Puloraca Fusion brings together multicultural cuisine with modern culinary innovations. Our expert chefs craft unique dishes that honor tradition while embracing contemporary flavors.</p>
                 <p>Located in the heart of Kokkola, we offer an unforgettable dining experience that combines authentic tastes with modern presentation. </p>
                 <p>Embark on a culinary adventure at Puloraca Fusion. We're a haven where tradition meets innovation, where ancient Japanese flavors dance with contemporary artistry. Prepare to be captivated by our unique dishes and an unforgettable dining experience.</p> 
@@ -132,7 +132,7 @@ $isLoggedIn = isset($_SESSION["user_id"]);
             </div>
             <div class="footer-links">
                 <a href="puloraca1.github.io/HTML AND OTHER PAGES/privacy.html">Privacy Policy</a>
-                <a href="puloraca1.github.io/HTML AND OTHER PAGES/contact form/contact.html">Contact Us</a>
+                <a href="HTML%20AND%20OTHER%20PAGES/contact%20form/contact.html">Contact Us</a>
                 <a href="puloraca1.github.io/HTML AND OTHER PAGES/feedback/feedback_form.html">Feedback</a>
                 <a href="puloraca1.github.io/HTML AND OTHER PAGES/login/login.html">Login</a>
             </div>
