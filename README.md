@@ -84,3 +84,6 @@ Week 2: Core feature implementation
 Week 3: Front-end development
 Week 4: Testing and deployment## Progress
 
+## Progress
+
+- Updated the Home, Menu, and Contact links in [PR #1](https://github.com/Josue-1303/best-jollof-group-11/pull/1). Testing in XAMPP is still pending.
